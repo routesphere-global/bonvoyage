@@ -41,7 +41,7 @@ jobs:
           persist-credentials: false
           ref: ${{ github.sha }}
       - name: Use the reviewed Node.js runtime
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '24'
       - name: Install locked workflow-verifier dependencies
@@ -84,7 +84,7 @@ jobs:
           persist-credentials: false
           ref: ${{ github.sha }}
       - name: Use the reviewed Node.js runtime
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '24'
       - name: Download baseline Debian builder A
@@ -347,7 +347,7 @@ jobs:
           persist-credentials: false
           ref: ${{ github.sha }}
       - name: Use the reviewed Node.js runtime
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '24'
       - name: Download same-run lifecycle intakes
